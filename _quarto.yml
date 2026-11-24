@@ -74,6 +74,8 @@ website:
             href: comunidad.qmd
           - text: "La newsletter de los lunes"
             href: suscribete.qmd
+          - text: "Saturnales: mándame un poema"
+            href: saturnales.qmd
       - text: "Prensa y colaboraciones"
         href: colaboraciones.qmd
       - text: "Contacto"

@@ -916,3 +916,26 @@ p.efem-acciones { margin: .4rem 0 0; font-size: .88rem; }
   .efem-romana { margin-top: 0; }
   .efem-meses { top: 3.2rem; }
 }
+
+/* ---------- Saturnales: calendario de Adviento (saturnales.qmd) ---------- */
+.sat-calendario { display: grid; grid-template-columns: repeat(6, 1fr); gap: .55rem; margin: 1.6rem 0 .8rem;
+  padding: .8rem; background: var(--burdeos); border: 3px double var(--bronce); }
+.sat-puerta { position: relative; aspect-ratio: 1 / 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: .25rem; padding: .3rem; border: 1px solid rgba(167,134,88,.8); background: #5a2232; color: var(--marfil); cursor: pointer;
+  font-family: var(--fell); transition: transform .15s ease, background .15s ease; }
+.sat-puerta:hover, .sat-puerta:focus-visible { transform: translateY(-2px); background: #6d2a3d; outline: none; box-shadow: 0 0 0 2px var(--bronce); }
+.sat-num { font-size: 1.9rem; line-height: 1; }
+.sat-lazo { width: 1.4rem; height: .5rem; border: 2px solid var(--bronce); border-radius: 50% 50% 0 0; position: relative; }
+.sat-lazo::after { content: ""; position: absolute; left: 50%; top: .35rem; width: 2px; height: .6rem; background: var(--bronce); }
+.sat-puerta.abierta { background: var(--pergamino); color: var(--granate); }
+.sat-puerta.abierta .sat-mini { font-family: var(--garamond); font-size: .72rem; line-height: 1.15; color: var(--burdeos); text-align: center; }
+.sat-puerta.es-hoy { box-shadow: 0 0 0 3px #C9A86A; }
+.sat-puerta-texto { max-width: var(--medida); margin: 0 0 1.6rem; padding: 1rem 1.3rem; background: #FBF7EE; border-left: 3px solid var(--granate); }
+.sat-puerta-texto p { margin: 0 0 .35rem; }
+.sat-dia { font-style: italic; color: var(--oliva); font-size: .95rem; }
+.sat-titulo { font-family: var(--fell); font-size: 1.35rem; color: var(--burdeos); }
+.sat-stories { font-size: .95rem; margin-top: .5rem !important; }
+.sat-cerrada { font-style: italic; }
+.sat-form .sat-check { display: flex; gap: .5rem; align-items: center; font-style: normal; color: var(--tinta); margin-top: .8rem; }
+.sat-fuentes { font-size: .9rem; font-style: italic; color: var(--oliva); }
+@media (max-width: 640px) { .sat-calendario { grid-template-columns: repeat(4, 1fr); } .sat-num { font-size: 1.5rem; } }

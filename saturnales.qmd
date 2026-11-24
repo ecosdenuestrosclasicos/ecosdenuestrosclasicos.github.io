@@ -1,0 +1,107 @@
+---
+title: "De las Saturnales a la Navidad"
+subtitle: "Un calendario de Adviento a la romana: si no tienes regalo, mándame un poema"
+description: "Del 1 al 24 de diciembre abro un regalo cada día. Como en las Saturnales de Marcial, el mejor regalo puede ser un texto: mándame un poema o un fragmento griego o latino y lo abriré en stories."
+image: imagenes/mapa-ruta.jpg
+toc: false
+---
+
+::: {.capitular}
+En diciembre, los romanos celebraban las Saturnales: siete días de banquetes, dados, túnicas cómodas y regalos. Pero no todo eran regalos caros. Marcial, que no tenía mucho dinero, explicaba a sus amigos que él no les mandaba plata ni ropa: les mandaba sus versos.
+:::
+
+Así que este año hago lo mismo. **Del 1 al 24 de diciembre abriré un regalo cada día en las stories de Instagram**, y quiero que esos regalos sean vuestros: un poema, unos versos, un fragmento de un autor griego o latino que os guste, una sentencia que os acompañe. Algo del mundo grecorromano, si puede ser, para abrirlo como se abre un paquete.
+
+```{=html}
+<div class="sat-calendario" id="sat-calendario" aria-label="Calendario de Adviento, del 1 al 24 de diciembre"></div>
+<div class="sat-puerta-texto" id="sat-puerta-texto" hidden aria-live="polite"></div>
+```
+
+## Mándame tu regalo
+
+Rellena el formulario con el texto que quieras regalarme. Puede ser tuyo, como hacía Marcial, o de un autor antiguo: en ese caso, dime quién es y de qué obra. Como no caben todos, cada día elegiré uno para abrirlo en stories, pero os invito a participar a todos: cada regalo me hará ilusión. Si prefieres que no diga tu nombre al leerlo, márcalo y lo abriré sin firma.
+
+```{=html}
+<form class="caja-propuesta sat-form" id="sat-form">
+  <label for="sat-texto">Tu regalo: el poema, los versos o el fragmento</label>
+  <textarea id="sat-texto" name="texto" rows="7" required></textarea>
+  <label for="sat-autor">Autor y obra <span>(si no es tuyo; por ejemplo, Catulo, poema 5)</span></label>
+  <input id="sat-autor" name="autor" type="text">
+  <label for="sat-nombre">Tu nombre o tu usuario de Instagram <span>(opcional)</span></label>
+  <input id="sat-nombre" name="nombre" type="text" autocomplete="name">
+  <label class="sat-check"><input type="checkbox" name="anonimo" id="sat-anonimo"> Prefiero que lo leas sin decir mi nombre</label>
+  <button class="boton lleno" type="submit">Enviar mi regalo</button>
+  <p class="form-nota">Al enviarlo se abre tu correo con el mensaje ya preparado. Solo tienes que darle a enviar. Se puede participar hasta el 23 de diciembre.</p>
+  <p class="form-aviso" hidden>Se ha abierto tu programa de correo. Si no aparece, escríbeme a <a href="mailto:ecosdenuestrosclasicos@gmail.com?subject=%5BEcos%20%C2%B7%20Saturnales%5D">ecosdenuestrosclasicos@gmail.com</a> con el asunto «Saturnales».</p>
+</form>
+```
+
+### Marcial y los regalos de diciembre
+
+Marcial dedicó dos libros enteros de epigramas a las etiquetas de los regalos de Saturnales: los *Xenia* y los *Apophoreta*, pequeños poemas de dos versos para acompañar un tarro de miel, unos dados, una lámpara o un libro. Y en otro epigrama se disculpa ante un amigo rico: en diciembre, cuando todos se mandan servilletas, cucharas y velas, él solo le envía sus libritos hechos en casa. Catulo, por su parte, se queja en broma de que su amigo Calvo le regaló por las Saturnales un libro de malos poetas, y amenaza con devolverle el favor.
+
+<p class="sat-fuentes">Fuentes: Marcial, <i>Epigramas</i> 5, 18; 13 y 14; Catulo 14; Macrobio, <i>Saturnales</i> 1, 7-10.</p>
+
+```{=html}
+<script>
+(function () {
+  // 24 puertas: cada una se abre el día que le toca, con una curiosidad de las Saturnales y el invierno romano.
+  var P = [
+    ['Las Saturnales', 'Empezaban el 17 de diciembre en honor de Saturno, el dios de la edad de oro, cuando no había ni amos ni esclavos.'],
+    ['El mundo al revés', 'Durante la fiesta los esclavos podían hablar con libertad y sentarse a la mesa; a veces los amos los servían.'],
+    ['Io Saturnalia', 'Era el saludo de la fiesta, como nuestro «felices fiestas». Se gritaba por las calles.'],
+    ['Fuera la toga', 'Se dejaba la toga y se vestía la synthesis, una túnica cómoda para cenar. Séneca se queja de que toda Roma parecía de fiesta.'],
+    ['El gorro de la libertad', 'Todos se ponían el pilleus, el gorro de fieltro de los esclavos liberados.'],
+    ['El rey de la fiesta', 'Se sorteaba un rey de las Saturnales, que daba órdenes absurdas a los invitados: cantar, bailar, llevar a alguien a hombros.'],
+    ['Dados permitidos', 'El juego de dados estaba prohibido el resto del año, pero en las Saturnales se jugaba en público.'],
+    ['Velas de cera', 'Uno de los regalos típicos eran los cerei, velas de cera: luz en los días más cortos del año.'],
+    ['Los Sigilarios', 'Al final de la fiesta se regalaban sigillaria, figuritas de barro o de cera, sobre todo a los niños.'],
+    ['El mejor de los días', 'Catulo llama a las Saturnales optimus dierum, «el mejor de los días».'],
+    ['Saturno atado', 'La estatua de Saturno tenía los pies atados con lana todo el año. En su fiesta se los desataban.'],
+    ['El tesoro de Roma', 'El templo de Saturno, en el Foro, guardaba el tesoro público. Sus columnas siguen en pie.'],
+    ['Plinio se esconde', 'Plinio el Joven se encerraba en una habitación aislada de su villa para no molestar a sus esclavos en plena fiesta.'],
+    ['Calígula alarga la fiesta', 'Las Saturnales empezaron siendo un día. Augusto las dejó en tres y Calígula añadió otro.'],
+    ['Etiquetas en verso', 'Marcial escribió dos libros de epigramas para acompañar los regalos: miel, aceitunas, una lámpara, un libro.'],
+    ['Opalia', 'El 19 de diciembre se honraba a Ops, diosa de la abundancia y esposa de Saturno.'],
+    ['El día más corto', 'Bruma venía de brevissima: el día más corto del año. Para César, el solsticio caía el 25 de diciembre.'],
+    ['Días alciónicos', 'Los antiguos creían que el mar se calmaba en torno al solsticio para que anidara el alción.'],
+    ['Angerona', 'El 21 se honraba a Angerona, la diosa con el dedo en los labios que guardaba el nombre secreto de Roma.'],
+    ['La nodriza de Rómulo', 'El 23 se recordaba a Aca Larentia, que según la leyenda crio a Rómulo y Remo.'],
+    ['Las Cronias', 'Los griegos tenían una fiesta parecida, las Cronias, en la que los amos comían con los esclavos.'],
+    ['Las Haloas', 'En pleno invierno, las mujeres de Eleusis celebraban las Haloas en honor de Deméter y Dioniso.'],
+    ['El Sol Invicto', 'El calendario de Roma del año 354 marca el 25 de diciembre como nacimiento del Sol Invicto.'],
+    ['Navidad en Roma', 'Ese mismo calendario del 354 es uno de los primeros documentos que sitúan el nacimiento de Cristo el 25 de diciembre.']
+  ];
+  var cal = document.getElementById('sat-calendario'), caja = document.getElementById('sat-puerta-texto');
+  var hoy = new Date(), dic = hoy.getMonth() === 11 ? hoy.getDate() : (hoy.getMonth() === 0 ? 32 : 0);
+  var orden = [7, 14, 3, 21, 10, 18, 1, 12, 23, 5, 16, 9, 20, 2, 13, 24, 6, 11, 19, 4, 15, 22, 8, 17];
+  cal.innerHTML = orden.map(function (d) {
+    var abierta = d <= dic;
+    return '<button type="button" class="sat-puerta' + (abierta ? ' abierta' : '') + (d === dic ? ' es-hoy' : '') + '" data-d="' + d + '"' +
+      (abierta ? '' : ' aria-disabled="true"') + ' aria-label="' + d + ' de diciembre' + (abierta ? '' : ', todavía cerrada') + '">' +
+      '<span class="sat-num">' + d + '</span>' + (abierta ? '<span class="sat-mini">' + P[d - 1][0] + '</span>' : '<span class="sat-lazo" aria-hidden="true"></span>') + '</button>';
+  }).join('');
+  cal.addEventListener('click', function (e) {
+    var b = e.target.closest('.sat-puerta'); if (!b) return;
+    var d = +b.dataset.d;
+    if (d > dic) { caja.innerHTML = '<p class="sat-cerrada">Esta puerta se abre el ' + d + ' de diciembre. ¡Paciencia, como con los regalos!</p>'; caja.hidden = false; return; }
+    caja.innerHTML = '<p class="sat-dia">' + d + ' de diciembre</p><p class="sat-titulo">' + P[d - 1][0] + '</p><p>' + P[d - 1][1] + '</p>' +
+      '<p class="sat-stories">Y hoy abro en <a href="https://www.instagram.com/ecosdenuestrosclasicos/">stories</a> uno de vuestros regalos.</p>';
+    caja.hidden = false;
+  });
+
+  // Formulario: abre un correo preparado con el asunto «[Ecos · Saturnales]»
+  var f = document.getElementById('sat-form');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var texto = f.texto.value.trim(); if (!texto) { f.texto.focus(); return; }
+    var autor = f.autor.value.trim(), nombre = f.nombre.value.trim(), anon = f.anonimo.checked;
+    var cuerpo = texto + (autor ? '\n\n(' + autor + ')' : '') + '\n\n— ' + (nombre || 'Sin nombre') +
+      (anon ? '\n[Prefiero que se lea sin mi nombre]' : '');
+    location.href = 'mailto:ecosdenuestrosclasicos@gmail.com?subject=' + encodeURIComponent('[Ecos · Saturnales] Un regalo para tu calendario') +
+      '&body=' + encodeURIComponent(cuerpo);
+    f.querySelector('.form-aviso').hidden = false;
+  });
+})();
+</script>
+```
