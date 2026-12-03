@@ -13,6 +13,7 @@ project:
     - assets/efemerides.js
     - assets/palabras-dia.js
     - assets/palabra-dia.js
+    - assets/lectura-seneca.js
     - assets/fecha-romana.js
     - assets/libro-datos.js
     - assets/libro-juego.js
@@ -120,6 +121,7 @@ format:
       - assets/formularios.html
       - assets/apoyo.html
       - assets/aniversario.html
+      - assets/adviento.html
       - assets/compartir.html
     toc: false
     smooth-scroll: true

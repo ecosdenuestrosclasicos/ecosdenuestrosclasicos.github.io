@@ -1,0 +1,16 @@
+---
+title: "Salir de la caverna"
+description: "¿Hay algo que sigáis eligiendo después de haber probado otras opciones? Platón y el mito de la caverna."
+date: 2026-11-04
+categories: [Vídeos, Grecia, Filosofía, Platón]
+---
+
+¿Hay algo que sigáis eligiendo después de haber probado otras opciones? Platón y el mito de la caverna.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DfVGsoDtvEz/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Platón, República 7, 514a-520a

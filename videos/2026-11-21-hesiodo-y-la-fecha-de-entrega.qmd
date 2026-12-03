@@ -1,0 +1,16 @@
+---
+title: "Hesíodo y la fecha de entrega"
+description: "Hace 2.700 años Hesíodo ya avisaba: quien lo deja todo para mañana acaba luchando con la ruina."
+date: 2026-11-21
+categories: [Vídeos, Grecia, Hesíodo]
+---
+
+Hace 2.700 años Hesíodo ya avisaba: quien lo deja todo para mañana acaba luchando con la ruina.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DgAszmfNFmu/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Hesíodo, Trabajos y días 410-413

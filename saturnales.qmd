@@ -44,7 +44,7 @@ Marcial dedicó dos libros enteros de epigramas a las etiquetas de los regalos d
 
 ```{=html}
 <script>
-(function () {
+document.addEventListener('DOMContentLoaded', function () {
   // 24 puertas: cada una se abre el día que le toca, con una curiosidad de las Saturnales y el invierno romano.
   var P = [
     ['Las Saturnales', 'Empezaban el 17 de diciembre en honor de Saturno, el dios de la edad de oro, cuando no había ni amos ni esclavos.'],
@@ -81,14 +81,20 @@ Marcial dedicó dos libros enteros de epigramas a las etiquetas de los regalos d
       (abierta ? '' : ' aria-disabled="true"') + ' aria-label="' + d + ' de diciembre' + (abierta ? '' : ', todavía cerrada') + '">' +
       '<span class="sat-num">' + d + '</span>' + (abierta ? '<span class="sat-mini">' + P[d - 1][0] + '</span>' : '<span class="sat-lazo" aria-hidden="true"></span>') + '</button>';
   }).join('');
+  function abrir(d) { var b = cal.querySelector('[data-d="' + d + '"]'); if (b) b.click(); }
   cal.addEventListener('click', function (e) {
     var b = e.target.closest('.sat-puerta'); if (!b) return;
     var d = +b.dataset.d;
     if (d > dic) { caja.innerHTML = '<p class="sat-cerrada">Esta puerta se abre el ' + d + ' de diciembre. ¡Paciencia, como con los regalos!</p>'; caja.hidden = false; return; }
-    caja.innerHTML = '<p class="sat-dia">' + d + ' de diciembre</p><p class="sat-titulo">' + P[d - 1][0] + '</p><p>' + P[d - 1][1] + '</p>' +
-      '<p class="sat-stories">Y hoy abro en <a href="https://www.instagram.com/ecosdenuestrosclasicos/">stories</a> uno de vuestros regalos.</p>';
+    var R = (window.ECOS_ADVIENTO || {})[d] || [];
+    var regalos = R.length ? '<div class="sat-regalos"><p class="sat-regalo-et">El regalo de este día</p>' + R.map(function (r) {
+        return '<p class="sat-regalo"><a href="' + r.url + '">' + r.titulo + '</a><br><span>' + r.texto + '</span></p>'; }).join('') + '</div>'
+      : '<p class="sat-stories">El regalo de este día, en <a href="https://www.instagram.com/ecosdenuestrosclasicos/">Instagram</a>.</p>';
+    caja.innerHTML = '<p class="sat-dia">' + d + ' de diciembre</p><p class="sat-titulo">' + P[d - 1][0] + '</p><p>' + P[d - 1][1] + '</p>' + regalos;
     caja.hidden = false;
   });
+
+  if (dic >= 1 && dic <= 24) abrir(dic);
 
   // Formulario: abre un correo preparado con el asunto «[Ecos · Saturnales]»
   var f = document.getElementById('sat-form');
@@ -102,6 +108,6 @@ Marcial dedicó dos libros enteros de epigramas a las etiquetas de los regalos d
       '&body=' + encodeURIComponent(cuerpo);
     f.querySelector('.form-aviso').hidden = false;
   });
-})();
+});
 </script>
 ```

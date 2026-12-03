@@ -1,0 +1,16 @@
+---
+title: "Séneca y lo que hacemos con el tiempo"
+description: "Un estoico de hace dos mil años diciéndome qué hacer con mi domingo."
+date: 2026-11-08
+categories: [Vídeos, Roma, Séneca, Estoicismo]
+---
+
+Un estoico de hace dos mil años diciéndome qué hacer con mi domingo.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DfeqhOlN71F/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Séneca, Cartas a Lucilio 1

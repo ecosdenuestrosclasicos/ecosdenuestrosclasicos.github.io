@@ -1,0 +1,61 @@
+<!-- Calendario de Adviento (1-24 de diciembre de 2026).
+     ECOS_ADVIENTO: los regalos de cada día, con enlace al vídeo de Instagram.
+     Para añadir un día: una entrada más con su número, título, texto corto y enlace.
+     La franja sale arriba en todas las páginas del 1 al 25 de diciembre y enlaza al último regalo.
+     La página saturnales.qmd usa estos mismos datos. -->
+<script>
+window.ECOS_ADVIENTO = {
+  1: [{ titulo: "No hay paquete: Séneca y el ruido de diciembre",
+        texto: "«December est mensis: cum maxime civitas sudat». Empiezo el calendario con un espacio vacío y una pregunta: ¿qué pediríais a diciembre que no cupiera en ningún paquete?",
+        url: "https://www.instagram.com/ecosdenuestrosclasicos/reel/DgafZ0XNQfZ/" }],
+  2: [{ titulo: "Acrópolis y los latigazos de Jerjes al Helesponto",
+        texto: "El regalo: Acrópolis, de Antonio Penadés (enviado por la editorial Almuzara). Y con él, la historia de Heródoto del rey que mandó azotar el mar.",
+        url: "https://www.instagram.com/ecosdenuestrosclasicos/reel/DgdC4CTtjUX/" }],
+  3: [{ titulo: "Los últimos días de Pompeya, en Bombas Gens",
+        texto: "Una invitación para el mismo día: la cabeza colosal de Lucio César, los moldes de Fiorelli y los grafitis de Pompeya.",
+        url: "https://www.instagram.com/ecosdenuestrosclasicos/reel/DgfopRcxFcN/" },
+      { titulo: "Valentia i Pompeia, en valencià",
+        texto: "Valentia también fue destruida, en el 75 a. n. e., y sigue bajo nuestros pies: de la fundación del 138 a. n. e. a la guerra entre Sertorio y Pompeyo y la Almoina.",
+        url: "https://www.instagram.com/ecosdenuestrosclasicos/reel/Dgf14z7xcsC/" }]
+};
+(function () {
+  var hoy = new Date();
+  if (hoy.getFullYear() !== 2026 || hoy.getMonth() !== 11 || hoy.getDate() > 25) return;
+  if (/saturnales(\.html)?$/.test(location.pathname)) return;
+  try { if (sessionStorage.getItem("ecos-adviento-cerrada") === "1") return; } catch (e) {}
+  var A = window.ECOS_ADVIENTO, d = Math.min(hoy.getDate(), 24), ultimo = 0;
+  for (var i = d; i >= 1; i--) if (A[i]) { ultimo = i; break; }
+  var r = ultimo ? A[ultimo][A[ultimo].length - 1] : null;
+  var titular = hoy.getDate() > 24 ? "Termina el calendario de Adviento de Ecos. ¡Felices fiestas!" :
+    "Día " + d + " del calendario de Adviento de Ecos";
+  var extra = (r ? '<a class="aniv-enlace" href="' + r.url + '">Último regalo: ' + r.titulo + '</a> · ' : '') +
+    '<a class="aniv-enlace" href="/saturnales.html">Mándame un poema para abrir</a>';
+
+  var f = document.createElement("aside");
+  f.className = "franja-aniversario franja-adviento";
+  f.setAttribute("aria-label", "Calendario de Adviento de Ecos");
+  f.innerHTML =
+    '<div class="aniv-dentro">' +
+      '<div class="aniv-lado aniv-fiesta">' +
+        '<p class="aniv-titular"><span class="aniv-anno">' + d + '</span>' + titular + '</p>' +
+        '<p class="aniv-extra">' + extra + '</p>' +
+      '</div>' +
+      '<div class="aniv-lado aniv-sabiduria">' +
+        '<p class="aniv-cita"><span lang="la">Io, Saturnalia!</span></p>' +
+        '<p class="aniv-trad">De las Saturnales a la Navidad: como Marcial, este diciembre regalamos versos.</p>' +
+      '</div>' +
+    '</div>' +
+    '<button class="aniv-cerrar" type="button" aria-label="Cerrar la franja del calendario de Adviento">×</button>';
+
+  function poner() {
+    var destino = document.getElementById("quarto-content");
+    if (!destino || !destino.parentNode) return;
+    destino.parentNode.insertBefore(f, destino);
+    f.querySelector(".aniv-cerrar").addEventListener("click", function () {
+      f.remove();
+      try { sessionStorage.setItem("ecos-adviento-cerrada", "1"); } catch (e) {}
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", poner); else poner();
+})();
+</script>

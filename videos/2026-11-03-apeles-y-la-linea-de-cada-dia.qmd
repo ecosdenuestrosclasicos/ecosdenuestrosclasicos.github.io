@@ -1,0 +1,16 @@
+---
+title: "Apeles y la línea de cada día"
+description: "Nulla dies sine linea: el pintor que no dejaba pasar un día sin trazar al menos una línea."
+date: 2026-11-03
+categories: [Vídeos, Grecia, Arte, Plinio]
+---
+
+Nulla dies sine linea: el pintor que no dejaba pasar un día sin trazar al menos una línea.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DfSXemntF0G/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Plinio el Viejo, Historia natural 35, 84

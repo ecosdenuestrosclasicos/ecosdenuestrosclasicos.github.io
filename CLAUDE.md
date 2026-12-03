@@ -64,3 +64,10 @@ Revisar las traducciones de las tres citas de la portada; fecha real de la lectu
 - Pestaña principal «El enigma del libro». Pinta título, acertijo, ruta en el mapa y línea del tiempo con `assets/libro-juego.js` a partir de `assets/libro-datos.js`.
 - `libro-datos.js` solo contiene lo YA DESVELADO: los puntos sellados llevan coordenadas/año y nada más. El plan completo está en el ordenador de Isa, fuera del repo (pregúntale). Nunca copiar nada de él al repo salvo lo que Isa pida desvelar.
 - Para desvelar: poner `estado: "revelado"` y añadir `nombre`, `capitulo`, `texto` (lugares) o `etiqueta`, `titulo`, `texto` (fechas). Título: `estado` "sellado" → "parcial" (con `palabras`, "_" = casilla cerrada) → "revelado". Acertijo: objeto `{numero, fecha, texto, pista}` o `null`.
+
+## Diciembre 2026: Adviento, Séneca y vídeos
+- `assets/adviento.html` (en include-after-body): datos `ECOS_ADVIENTO` con los regalos de cada día (título, texto, enlace al reel de Instagram) y franja verde arriba del 1 al 25 de diciembre. Para cada día nuevo, añadir una entrada. La usan `saturnales.qmd` (calendario de 24 puertas + formulario de poemas por correo) y la portada.
+- `assets/lectura-seneca.js`: lectura conjunta de Séneca, *De brevitate vitae*, un capítulo al día en Patreon (1-20 dic). Para cada capítulo publicado, rellenar url, titulo, frase, trad y pregunta. Página: `lecturas/brevedad-de-la-vida.qmd`.
+- Portada: bloque «Ahora en Ecos» (Adviento, Séneca, enigma del libro), pintado con esos datos.
+- `videos/*.qmd`: un archivo por vídeo (título, fecha, descripción, enlace al reel y fuentes). Al publicar un vídeo nuevo, añadir un archivo igual. Sin miniaturas (Instagram no permite enlazarlas de forma estable).
+- En la página de Saturnales no se dice que los poemas se elijan al azar ni que no se lean: se dice que cada día se elige uno para abrir en stories.

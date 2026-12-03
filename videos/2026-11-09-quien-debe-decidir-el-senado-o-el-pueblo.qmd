@@ -1,0 +1,16 @@
+---
+title: "¿Quién debe decidir, el Senado o el pueblo?"
+description: "Una historia de Plutarco que cambia cómo se leen las noticias."
+date: 2026-11-09
+categories: [Vídeos, Roma, República, Plutarco]
+---
+
+Una historia de Plutarco que cambia cómo se leen las noticias.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/Dfh021uN0-U/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Plutarco, Vidas paralelas

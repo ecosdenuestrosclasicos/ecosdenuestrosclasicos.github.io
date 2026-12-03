@@ -26,6 +26,12 @@ Leemos un libro entero entre todos, poco a poco y con el contexto delante.
 
 ```{=html}
 <div class="fichero">
+  <article class="ficha ficha-en-curso">
+    <span class="signatura">LEC. 02 · Séneca · en curso</span>
+    <h3><a href="lecturas/brevedad-de-la-vida.html"><cite>Sobre la brevedad de la vida</cite></a></h3>
+    <p>Un capítulo al día del 1 al 20 de diciembre: texto latino, traducción y una pregunta para pensar. El índice se completa cada día.</p>
+    <span class="relacion">Lectura conjunta · diciembre</span>
+  </article>
   <article class="ficha">
     <span class="signatura">LEC. 01 · Suetonio</span>
     <h3><a href="lecturas/doce-cesares.html"><cite>Los doce césares</cite></a></h3>
@@ -143,8 +149,8 @@ Los que más aparecen en Ecos, y en qué parte del proyecto los he trabajado.
   <article class="ficha">
     <span class="signatura">Lat. · s. I n. e.</span>
     <h3>Séneca</h3>
-    <p>Las cartas a Lucilio, filosofía para el día a día escrita por alguien con una relación bastante complicada con el poder.</p>
-    <span class="relacion">Reflexiones</span>
+    <p>Las cartas a Lucilio y <cite>Sobre la brevedad de la vida</cite>: filosofía para el día a día escrita por alguien con una relación bastante complicada con el poder.</p>
+    <span class="relacion">Lectura conjunta de diciembre</span>
   </article>
   <article class="ficha">
     <span class="signatura">Gr. · ss. I–II n. e.</span>

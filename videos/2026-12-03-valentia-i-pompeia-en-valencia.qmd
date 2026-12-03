@@ -1,0 +1,17 @@
+---
+title: "Valentia i Pompeia, en valencià"
+description: "Valentia también fue destruida, en el 75 a. n. e., y sigue bajo el centro de València: de la fundación del 138 a. n. e. a la guerra entre Sertorio y Pompeyo, la Almoina y el circo. En valenciano, con subtítulos en castellano."
+date: 2026-12-03
+categories: [Vídeos, Roma, Hispania, Arqueología]
+---
+
+Valentia también fue destruida, en el 75 a. n. e., y sigue bajo el centro de València: de la fundación del 138 a. n. e. a la guerra entre Sertorio y Pompeyo, la Almoina y el circo. En valenciano, con subtítulos en castellano.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/Dgf14z7xcsC/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Livio, Periochae 55
+- Salustio, Historias 2, 98 (carta de Pompeyo)

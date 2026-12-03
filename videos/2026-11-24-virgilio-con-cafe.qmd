@@ -1,0 +1,12 @@
+---
+title: "Virgilio, con café"
+description: "Vuestros recuerdos de los primeros vídeos y un rato con Virgilio."
+date: 2026-11-24
+categories: [Vídeos, Roma, Literatura, Virgilio]
+---
+
+Vuestros recuerdos de los primeros vídeos y un rato con Virgilio.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DgIgaOHNQja/">Ver el vídeo en Instagram</a></p>
+```

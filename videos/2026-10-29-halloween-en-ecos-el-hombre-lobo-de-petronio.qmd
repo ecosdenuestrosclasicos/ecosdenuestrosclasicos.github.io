@@ -1,0 +1,16 @@
+---
+title: "Halloween en Ecos: el hombre lobo de Petronio"
+description: "Un compañero de viaje, un atajo por el cementerio y la luna llena."
+date: 2026-10-29
+categories: [Vídeos, Roma, Halloween, Petronio]
+---
+
+Un compañero de viaje, un atajo por el cementerio y la luna llena.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DfF0OymNEn9/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Petronio, Satiricón 61-62

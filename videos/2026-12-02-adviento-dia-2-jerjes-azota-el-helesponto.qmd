@@ -1,0 +1,16 @@
+---
+title: "Adviento, día 2: Jerjes azota el Helesponto"
+description: "Una tormenta destroza los puentes de Jerjes y el rey manda dar trescientos latigazos al mar. La historia de Heródoto, con un libro de regalo."
+date: 2026-12-02
+categories: [Vídeos, Grecia, Heródoto, Adviento]
+---
+
+Una tormenta destroza los puentes de Jerjes y el rey manda dar trescientos latigazos al mar. La historia de Heródoto, con un libro de regalo.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DgdC4CTtjUX/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Heródoto 7, 34-35

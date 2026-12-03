@@ -1,0 +1,12 @@
+---
+title: "Platón: entender o que te entiendan"
+description: "Esas conversaciones en las que los dos hablan de lo mismo y aun así no se encuentran."
+date: 2026-11-25
+categories: [Vídeos, Grecia, Filosofía, Platón]
+---
+
+Esas conversaciones en las que los dos hablan de lo mismo y aun así no se encuentran.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DgLBBhotaNw/">Ver el vídeo en Instagram</a></p>
+```

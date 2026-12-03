@@ -1,0 +1,12 @@
+---
+title: "Un año de Ecos"
+description: "El 23 de noviembre de 2025 publiqué el primer vídeo. Un rato para divagar, con café, y para daros las gracias."
+date: 2026-11-23
+categories: [Vídeos, Ecos]
+---
+
+El 23 de noviembre de 2025 publiqué el primer vídeo. Un rato para divagar, con café, y para daros las gracias.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DgF4K_ZNydC/">Ver el vídeo en Instagram</a></p>
+```

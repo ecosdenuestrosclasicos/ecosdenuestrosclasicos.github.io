@@ -1,0 +1,12 @@
+---
+title: "Estereotipos, Aristóteles y paella"
+description: "Antes de comer paella, una charla sobre estereotipos con Aristóteles de fondo."
+date: 2026-10-23
+categories: [Vídeos, Grecia, Filosofía, Aristóteles]
+---
+
+Antes de comer paella, una charla sobre estereotipos con Aristóteles de fondo.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/De1-vxet5L5/">Ver el vídeo en Instagram</a></p>
+```

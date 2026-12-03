@@ -939,3 +939,40 @@ p.efem-acciones { margin: .4rem 0 0; font-size: .88rem; }
 .sat-form .sat-check { display: flex; gap: .5rem; align-items: center; font-style: normal; color: var(--tinta); margin-top: .8rem; }
 .sat-fuentes { font-size: .9rem; font-style: italic; color: var(--oliva); }
 @media (max-width: 640px) { .sat-calendario { grid-template-columns: repeat(4, 1fr); } .sat-num { font-size: 1.5rem; } }
+.sat-regalos { margin-top: .8rem; padding-top: .7rem; border-top: 1px solid rgba(167,134,88,.5); }
+.sat-regalo-et { font-family: var(--fell); color: var(--granate); font-size: 1.05rem; }
+.sat-regalo { margin: .2rem 0 .7rem !important; }
+.sat-regalo a { font-weight: 500; }
+.sat-regalo span { font-size: .96rem; color: var(--tinta); }
+.franja-adviento { background: #3F5A3C; }
+.franja-adviento .aniv-anno { border-color: #E9D3A6; }
+
+/* ---------- Portada: «Ahora en Ecos» ---------- */
+.ahora { max-width: 64rem; margin: 2.2rem auto 1rem; padding: 0 1rem; }
+.ahora[hidden] { display: none; }
+.ahora-titulo { font-family: var(--fell); color: var(--granate); font-size: 1.6rem; text-align: center; margin: 0 0 1rem; }
+.ahora-tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.1rem; }
+.ahora-tarjeta { background: #FBF7EF; border: 1px solid rgba(167,134,88,.6); border-top: 3px solid var(--granate); padding: 1.1rem 1.25rem 1.2rem; }
+.ahora-tarjeta p { margin: 0 0 .45rem; max-width: none; font-size: 1rem; line-height: 1.45; }
+p.ahora-et { font-family: var(--garamond); font-style: italic; color: var(--oliva); font-size: .92rem; }
+p.ahora-tit { font-family: var(--fell); font-size: 1.25rem; line-height: 1.2; }
+.ahora-tit a { color: var(--burdeos); text-decoration: none; }
+.ahora-tit a:hover { text-decoration: underline; }
+p.ahora-mas { margin-top: .7rem; font-size: .95rem; }
+
+/* ---------- Lectura conjunta de Séneca ---------- */
+.ficha-en-curso { border-color: var(--granate) !important; box-shadow: 0 0 0 2px rgba(101,38,56,.15); }
+.seneca-indice { list-style: none; padding: 0; margin: 1.6rem 0 2rem; max-width: var(--medida); counter-reset: none; }
+.seneca-cap { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr); gap: 1rem; padding: .9rem 0; border-top: 1px solid var(--pergamino); }
+.seneca-cap p { margin: 0 0 .25rem; max-width: none; }
+.seneca-num { font-family: var(--fell); font-size: 1.6rem; color: var(--bronce-osc); text-align: right; line-height: 1.1; }
+.seneca-cap.publicado .seneca-num { color: var(--granate); }
+.seneca-fecha { font-family: var(--garamond); font-style: italic; color: var(--oliva); font-size: .92rem; }
+.seneca-titulo { font-family: var(--fell); font-size: 1.3rem; line-height: 1.2; }
+.seneca-titulo a { color: var(--burdeos); }
+.seneca-frase { font-size: 1rem; }
+.seneca-frase span { color: var(--oliva); }
+.seneca-pregunta { font-size: .97rem; }
+.seneca-pendiente { color: var(--oliva); }
+.video-enlace { margin: 1.2rem 0 1.6rem; }
+.ahora-tarjeta p, .seneca-cap p, .sat-puerta-texto p { text-align: left; hyphens: manual; }

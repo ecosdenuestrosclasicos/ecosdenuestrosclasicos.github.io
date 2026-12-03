@@ -1,0 +1,17 @@
+---
+title: "Didio Juliano compró el Imperio"
+description: "En el 193 los pretorianos subastaron el Imperio y Didio Juliano pujó más alto. Le duró 66 días."
+date: 2026-11-27
+categories: [Vídeos, Roma, Emperadores]
+---
+
+En el 193 los pretorianos subastaron el Imperio y Didio Juliano pujó más alto. Le duró 66 días.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DgQKsDHRLmS/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Dion Casio 74, 11-17
+- Historia Augusta, Didio Juliano

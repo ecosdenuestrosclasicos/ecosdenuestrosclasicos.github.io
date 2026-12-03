@@ -1,0 +1,16 @@
+---
+title: "El barco de Teseo y el árbol de Navidad"
+description: "¿Cuánto puede cambiar algo antes de dejar de ser lo mismo? Plutarco y el barco al que se le iban cambiando las tablas."
+date: 2026-11-28
+categories: [Vídeos, Grecia, Filosofía, Plutarco]
+---
+
+¿Cuánto puede cambiar algo antes de dejar de ser lo mismo? Plutarco y el barco al que se le iban cambiando las tablas.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DgTA9xntLx8/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Plutarco, Teseo 23, 1

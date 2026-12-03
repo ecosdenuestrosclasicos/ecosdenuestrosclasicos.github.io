@@ -1,0 +1,16 @@
+---
+title: "Halloween en Ecos: Ericto"
+description: "La bruja más terrible de la literatura latina, en la Guerra civil de Lucano."
+date: 2026-10-31
+categories: [Vídeos, Roma, Halloween, Lucano]
+---
+
+La bruja más terrible de la literatura latina, en la Guerra civil de Lucano.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DfK82rgyd5V/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Lucano, Farsalia 6, 507-830

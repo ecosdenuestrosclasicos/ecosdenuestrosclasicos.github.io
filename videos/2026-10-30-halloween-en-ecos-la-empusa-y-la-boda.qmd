@@ -1,0 +1,16 @@
+---
+title: "Halloween en Ecos: la empusa y la boda"
+description: "Un joven filósofo a punto de casarse con una novia demasiado perfecta."
+date: 2026-10-30
+categories: [Vídeos, Grecia, Halloween, Filóstrato]
+---
+
+Un joven filósofo a punto de casarse con una novia demasiado perfecta.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DfIZBZIx3LO/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Filóstrato, Vida de Apolonio de Tiana 4, 25

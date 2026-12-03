@@ -1,0 +1,17 @@
+---
+title: "Aquiles y una frase de Cicerón"
+description: "Una frase para pensar despacio, de la embajada de la Ilíada a las Filípicas."
+date: 2026-11-02
+categories: [Vídeos, Grecia, Roma, Homero, Cicerón]
+---
+
+Una frase para pensar despacio, de la embajada de la Ilíada a las Filípicas.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DfPyz4nRR8H/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Homero, Ilíada 9
+- Cicerón, Filípicas 9, 10

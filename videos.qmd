@@ -7,7 +7,7 @@ listing:
   contents: "videos/*.qmd"
   type: grid
   sort: "date desc"
-  fields: [image, date, title, description, categories]
+  fields: [date, title, description, categories]
   categories: true
   date-format: "D MMM YYYY"
 ---

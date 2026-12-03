@@ -1,0 +1,16 @@
+---
+title: "Halloween en Ecos: Licaón"
+description: "Un anfitrión que debió limitarse a ofrecer chuches: el rey que sirvió carne humana a Zeus."
+date: 2026-10-26
+categories: [Vídeos, Grecia, Halloween, Ovidio]
+---
+
+Un anfitrión que debió limitarse a ofrecer chuches: el rey que sirvió carne humana a Zeus.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/De-GQ2gNhjc/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Ovidio, Metamorfosis 1, 209-243

@@ -1,0 +1,16 @@
+---
+title: "Polýtropos, el de muchos giros"
+description: "La palabra con la que empieza la Odisea para describir a Odiseo, y todo lo que cabe en ella."
+date: 2026-11-05
+categories: [Vídeos, Grecia, Odisea, Palabras]
+---
+
+La palabra con la que empieza la Odisea para describir a Odiseo, y todo lo que cabe en ella.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DfXku7StN9k/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Homero, Odisea 1, 1

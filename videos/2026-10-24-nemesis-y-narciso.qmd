@@ -1,0 +1,16 @@
+---
+title: "Némesis y Narciso"
+description: "Una reflexión grabada con fiebre sobre la diosa del castigo justo y el joven que se enamoró de su reflejo."
+date: 2026-10-24
+categories: [Vídeos, Grecia, Mitología, Ovidio]
+---
+
+Una reflexión grabada con fiebre sobre la diosa del castigo justo y el joven que se enamoró de su reflejo.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/De4hfNjN_wA/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Ovidio, Metamorfosis 3, 339-510

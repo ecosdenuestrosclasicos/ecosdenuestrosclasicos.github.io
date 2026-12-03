@@ -1,0 +1,16 @@
+---
+title: "Adviento, día 1: Séneca y el ruido de diciembre"
+description: "«December est mensis: cum maxime civitas sudat». El calendario empieza sin paquete y con una pregunta."
+date: 2026-12-01
+categories: [Vídeos, Roma, Séneca, Adviento]
+---
+
+«December est mensis: cum maxime civitas sudat». El calendario empieza sin paquete y con una pregunta.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DgafZ0XNQfZ/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Séneca, Cartas a Lucilio 18, 1

@@ -1,0 +1,16 @@
+---
+title: "Tácito y nuestra dependencia"
+description: "Un vídeo editado a mano, sin inteligencia artificial, para pensar en lo que dependemos de las herramientas."
+date: 2026-11-13
+categories: [Vídeos, Roma, Tácito]
+---
+
+Un vídeo editado a mano, sin inteligencia artificial, para pensar en lo que dependemos de las herramientas.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DfsHm1lRQHk/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Tácito, Anales 12

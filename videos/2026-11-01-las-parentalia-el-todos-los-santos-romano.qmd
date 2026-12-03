@@ -1,0 +1,16 @@
+---
+title: "Las Parentalia, el Todos los Santos romano"
+description: "Flores, familia y un recuerdo para los que ya no se sientan con nosotros: cómo honraban los romanos a sus muertos."
+date: 2026-11-01
+categories: [Vídeos, Roma, Costumbres, Ovidio]
+---
+
+Flores, familia y un recuerdo para los que ya no se sientan con nosotros: cómo honraban los romanos a sus muertos.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DfMox-ZNZnb/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Ovidio, Fastos 2, 533-616

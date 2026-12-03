@@ -1,0 +1,17 @@
+---
+title: "La paradoja del montón"
+description: "¿Cuántos granos hacen falta para que haya un montón? La paradoja sorites y un pequeño experimento."
+date: 2026-10-19
+categories: [Vídeos, Grecia, Filosofía, Lógica]
+---
+
+¿Cuántos granos hacen falta para que haya un montón? La paradoja sorites y un pequeño experimento.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/Deru2z7NEyc/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Diógenes Laercio 2, 108 (Eubúlides)
+- Cicerón, Académicos 2, 49

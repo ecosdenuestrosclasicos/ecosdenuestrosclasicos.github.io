@@ -1,0 +1,17 @@
+---
+title: "Mitrídates, inmune al veneno"
+description: "Se pasó la vida haciéndose inmune al veneno… y le funcionó demasiado bien."
+date: 2026-11-19
+categories: [Vídeos, Roma, Oriente]
+---
+
+Se pasó la vida haciéndose inmune al veneno… y le funcionó demasiado bien.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/Df7j8nWtIPn/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Apiano, Guerras mitridáticas 111
+- Plinio el Viejo, Historia natural 25, 5-7

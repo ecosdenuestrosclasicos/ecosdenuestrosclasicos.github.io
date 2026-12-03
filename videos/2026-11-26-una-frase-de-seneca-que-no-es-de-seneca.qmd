@@ -1,0 +1,12 @@
+---
+title: "Una frase de Séneca que no es de Séneca"
+description: "Pedí a una inteligencia artificial una cita falsa de Séneca y sonaba más sabia que muchas verdaderas. Por qué hay que pedir siempre autor, obra y pasaje."
+date: 2026-11-26
+categories: [Vídeos, Roma, Séneca, Fuentes]
+---
+
+Pedí a una inteligencia artificial una cita falsa de Séneca y sonaba más sabia que muchas verdaderas. Por qué hay que pedir siempre autor, obra y pasaje.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DgNlfIHt7pZ/">Ver el vídeo en Instagram</a></p>
+```

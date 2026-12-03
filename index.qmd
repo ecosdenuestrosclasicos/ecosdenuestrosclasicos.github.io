@@ -22,6 +22,43 @@ toc: false
   </p>
 </header>
 
+<section class="ahora" id="ahora" aria-labelledby="ahora-titulo" hidden>
+  <h2 id="ahora-titulo" class="ahora-titulo">Ahora en Ecos</h2>
+  <div class="ahora-tarjetas" id="ahora-tarjetas"></div>
+</section>
+<script src="assets/lectura-seneca.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var caja = document.getElementById('ahora-tarjetas'); if (!caja) return;
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  var hoy = new Date(), t = [];
+  var A = window.ECOS_ADVIENTO;
+  if (A && hoy.getFullYear() === 2026 && hoy.getMonth() === 11 && hoy.getDate() <= 25) {
+    var d = Math.min(hoy.getDate(), 24), u = 0;
+    for (var i = d; i >= 1; i--) if (A[i]) { u = i; break; }
+    var r = u ? A[u][A[u].length - 1] : null;
+    t.push('<article class="ahora-tarjeta"><p class="ahora-et">Calendario de Adviento · día ' + d + '</p>' +
+      (r ? '<p class="ahora-tit"><a href="' + r.url + '">' + esc(r.titulo) + '</a></p><p>' + esc(r.texto) + '</p>' : '<p class="ahora-tit">De las Saturnales a la Navidad</p>') +
+      '<p class="ahora-mas"><a href="saturnales.html">Abrir el calendario y mandarme un poema</a></p></article>');
+  }
+  var S = window.ECOS_SENECA;
+  if (S) {
+    var pub = S.capitulos.filter(function (c) { return c.url; }), c = pub[pub.length - 1];
+    var fin = new Date(S.inicio[0], S.inicio[1], S.inicio[2] + S.capitulos.length + 7);
+    if (c && hoy < fin) t.push('<article class="ahora-tarjeta"><p class="ahora-et">Leemos juntos · Séneca, capítulo ' + c.n + '</p>' +
+      '<p class="ahora-tit"><a href="' + c.url + '">' + esc(c.titulo) + '</a></p>' +
+      '<p><i lang="la">' + esc(c.frase) + '</i><br>«' + esc(c.trad) + '»</p>' +
+      '<p class="ahora-mas"><a href="lecturas/brevedad-de-la-vida.html">Todos los capítulos de <cite>Sobre la brevedad de la vida</cite></a></p></article>');
+  }
+  t.push('<article class="ahora-tarjeta"><p class="ahora-et">El enigma del libro</p>' +
+    '<p class="ahora-tit"><a href="libro.html">Un título sellado, 15 lugares y 23 fechas por desvelar</a></p>' +
+    '<p>El libro que estoy escribiendo se irá abriendo con acertijos hasta su publicación. ¿Te atreves con la palabra?</p>' +
+    '<p class="ahora-mas"><a href="suscribete.html">Los acertijos llegan antes por la newsletter</a></p></article>');
+  caja.innerHTML = t.join('');
+  document.getElementById('ahora').hidden = false;
+});
+</script>
+
 ```
 
 {{< include assets/mapa-ruta.md >}}

@@ -1,0 +1,17 @@
+---
+title: "Epicuro y el queso"
+description: "Epicuro no era nada de lo que solemos pensar: le bastaba un poco de queso para hacer un banquete."
+date: 2026-11-22
+categories: [Vídeos, Grecia, Filosofía, Epicuro]
+---
+
+Epicuro no era nada de lo que solemos pensar: le bastaba un poco de queso para hacer un banquete.
+
+```{=html}
+<p class="video-enlace"><a class="boton lleno" href="https://www.instagram.com/ecosdenuestrosclasicos/reel/DgC4Wk1tE2k/">Ver el vídeo en Instagram</a></p>
+```
+
+## Fuentes
+
+- Diógenes Laercio 10, 11
+- Epicuro, Carta a Meneceo 130-131
