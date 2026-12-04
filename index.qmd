@@ -27,6 +27,7 @@ toc: false
   <div class="ahora-tarjetas" id="ahora-tarjetas"></div>
 </section>
 <script src="assets/lectura-seneca.js"></script>
+<script src="assets/juegos-haikus.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   var caja = document.getElementById('ahora-tarjetas'); if (!caja) return;
@@ -49,6 +50,15 @@ document.addEventListener('DOMContentLoaded', function () {
       '<p class="ahora-tit"><a href="' + c.url + '">' + esc(c.titulo) + '</a></p>' +
       '<p><i lang="la">' + esc(c.frase) + '</i><br>«' + esc(c.trad) + '»</p>' +
       '<p class="ahora-mas"><a href="lecturas/brevedad-de-la-vida.html">Todos los capítulos de <cite>Sobre la brevedad de la vida</cite></a></p></article>');
+  }
+  var H = window.ECOS_HAIKUS;
+  if (H) {
+    var n = Math.round((Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()) - Date.UTC(H.inicio[0], H.inicio[1], H.inicio[2])) / 864e5);
+    var hk = H.lista[((n % H.lista.length) + H.lista.length) % H.lista.length];
+    t.push('<article class="ahora-tarjeta"><p class="ahora-et">Juega hoy · Haiku enigma</p>' +
+      '<p class="ahora-haiku">' + hk.v.map(esc).join('<br>') + '</p>' +
+      '<p class="ahora-tit"><a href="haiku.html">¿De quién habla?</a></p>' +
+      '<p class="ahora-mas"><a href="quien-lo-dijo.html">Y la frase del día: ¿quién lo dijo?</a></p></article>');
   }
   t.push('<article class="ahora-tarjeta"><p class="ahora-et">El enigma del libro</p>' +
     '<p class="ahora-tit"><a href="libro.html">Un título sellado, 15 lugares y 23 fechas por desvelar</a></p>' +

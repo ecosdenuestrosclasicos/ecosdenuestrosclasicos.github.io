@@ -1,0 +1,21 @@
+---
+title: "¿Quién lo dijo?"
+subtitle: "Una frase griega o latina al día, y cuatro autores para elegir"
+description: "Cada día, una cita del mundo grecorromano con su texto original. Elige quién la escribió entre cuatro opciones y descubre de dónde viene."
+image: imagenes/mapa-ruta.jpg
+toc: false
+---
+
+Cada día, una frase de Grecia o de Roma. Algunas las has oído mil veces; otras, quizá nunca. Elige quién la dijo o la escribió: solo hay una oportunidad. Después verás de qué obra sale, en qué contexto se dijo y, a veces, por qué no significaba lo que solemos creer.
+
+```{=html}
+<div class="juego" id="juego-cita" aria-live="polite"><noscript>Este juego necesita JavaScript.</noscript></div>
+<script src="assets/juegos-citas.js"></script>
+<script src="assets/juegos.js"></script>
+```
+
+### De dónde salen las frases
+
+Todas las frases están localizadas en su obra, con libro, capítulo o verso, y van con su texto en latín o en griego. Las traducciones son propias y buscan ser fieles antes que bonitas. Cuando una frase famosa no aparece tal cual en ningún autor antiguo, o la dice un personaje y no el autor, la nota lo explica. Si una cita circula con el nombre equivocado, aquí lo vas a saber.
+
+<p class="juego-otros">¿Quieres más? Prueba el <a href="haiku.html">haiku enigma</a> o <a href="retrato.html">hazme un retrato a la antigua</a>.</p>

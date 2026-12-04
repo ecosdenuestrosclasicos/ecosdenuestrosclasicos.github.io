@@ -1,0 +1,69 @@
+---
+title: "Hazme un retrato a la antigua"
+subtitle: "Diez preguntas sobre mí. No hay respuestas correctas: lo que cuenta es tu porqué"
+description: "Si yo fuera un personaje de la mitología, ¿cuál sería? ¿Qué autor me llevaría a una isla desierta? Diez preguntas para retratarme a la antigua, sin respuesta correcta."
+image: imagenes/mapa-ruta.jpg
+toc: false
+comments:
+  giscus:
+    repo: ecosdenuestrosclasicos/ecosdenuestrosclasicos.github.io
+    repo-id: "R_kgDOVs3uXQ"
+    category: "Comentarios"
+    category-id: "DIC_kwDOVs3uXc4DLIbd"
+    mapping: pathname
+    reactions-enabled: true
+    input-position: top
+    loading: lazy
+    language: es
+    theme: https://ecosdenuestrosclasicos.com/assets/giscus-ecos.css
+---
+
+Los antiguos hacían retratos con palabras: Suetonio describe cómo eran los emperadores por dentro y por fuera, y Plutarco decía que una broma o un gesto revelan más que una batalla. Ahora te toca a ti retratarme a mí.
+
+Aquí no hay respuestas correctas ni puntuación. Contesta lo que quieras, todas o solo una, y sobre todo **explica por qué**: eso es lo que me interesa. Puedes mandármelo por correo o, si prefieres que lo lean los demás, dejarlo en los comentarios de abajo.
+
+```{=html}
+<form class="caja-propuesta retrato-form" id="retrato-form">
+  <ol class="retrato-preguntas" id="retrato-preguntas"></ol>
+  <label for="retrato-nombre">Tu nombre o tu usuario de Instagram <span>(opcional)</span></label>
+  <input id="retrato-nombre" name="nombre" type="text" autocomplete="name">
+  <button class="boton lleno" type="submit">Enviarme mi retrato</button>
+  <p class="form-nota">Al enviarlo se abre tu correo con tus respuestas ya escritas. Solo tienes que darle a enviar.</p>
+  <p class="form-aviso" hidden>Se ha abierto tu programa de correo. Si no aparece, escríbeme a <a href="mailto:ecosdenuestrosclasicos@gmail.com?subject=%5BEcos%20%C2%B7%20Retrato%5D">ecosdenuestrosclasicos@gmail.com</a> con el asunto «Retrato».</p>
+  <p class="form-aviso retrato-vacio" hidden>Contesta al menos una pregunta antes de enviarlo.</p>
+</form>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var Q = [
+    'Si yo fuera un personaje de la mitología, ¿quién sería?',
+    '¿Qué autor griego o latino me llevaría a una isla desierta?',
+    '¿Griego o latín: cuál crees que me gusta más?',
+    '¿En qué ciudad antigua me imaginas viviendo: Atenas, Roma, Alejandría, Pompeya, otra?',
+    '¿Qué dios o diosa crees que protegería Ecos?',
+    'Si Ecos fuera una obra clásica, ¿cuál sería?',
+    '¿Qué palabra griega o latina me define?',
+    '¿A qué personaje de la Antigüedad crees que invitaría a cenar?',
+    '¿Qué frase clásica me pondrías como lema?',
+    '¿A qué me habría dedicado en la Antigüedad?'
+  ];
+  var ol = document.getElementById('retrato-preguntas'), f = document.getElementById('retrato-form');
+  if (!ol || !f) return;
+  ol.innerHTML = Q.map(function (q, i) {
+    return '<li><label for="rq' + i + '">' + q + '</label><textarea id="rq' + i + '" rows="3" placeholder="Mi respuesta, y por qué…"></textarea></li>';
+  }).join('');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var partes = [];
+    Q.forEach(function (q, i) { var r = document.getElementById('rq' + i).value.trim(); if (r) partes.push((i + 1) + '. ' + q + '\n' + r); });
+    f.querySelector('.retrato-vacio').hidden = partes.length > 0;
+    if (!partes.length) return;
+    var nombre = f.nombre.value.trim();
+    location.href = 'mailto:ecosdenuestrosclasicos@gmail.com?subject=' + encodeURIComponent('[Ecos · Retrato] Mi retrato a la antigua') +
+      '&body=' + encodeURIComponent(partes.join('\n\n') + '\n\n— ' + (nombre || 'Sin nombre'));
+    f.querySelector('.form-aviso').hidden = false;
+  });
+});
+</script>
+```
+
+<p class="juego-otros">¿Prefieres un juego con solución? Prueba el <a href="haiku.html">haiku enigma</a> o <a href="quien-lo-dijo.html">¿Quién lo dijo?</a></p>

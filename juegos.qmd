@@ -1,0 +1,16 @@
+---
+title: "Juegos"
+subtitle: "Para pasar un rato con Grecia y Roma"
+description: "Un haiku enigma al día, una frase clásica para adivinar quién la dijo, un retrato a la antigua y el enigma del libro."
+image: imagenes/mapa-ruta.jpg
+toc: false
+---
+
+```{=html}
+<div class="ahora-tarjetas juegos-lista">
+  <article class="ahora-tarjeta"><p class="ahora-et">Cada día</p><p class="ahora-tit"><a href="haiku.html">Haiku enigma</a></p><p>Tres versos sobre un personaje, un mito o una historia antigua. Tres intentos y dos pistas para adivinar de quién habla.</p></article>
+  <article class="ahora-tarjeta"><p class="ahora-et">Cada día</p><p class="ahora-tit"><a href="quien-lo-dijo.html">¿Quién lo dijo?</a></p><p>Una frase griega o latina con su texto original y cuatro autores para elegir. Solo hay una oportunidad.</p></article>
+  <article class="ahora-tarjeta"><p class="ahora-et">Sin respuesta correcta</p><p class="ahora-tit"><a href="retrato.html">Hazme un retrato a la antigua</a></p><p>Diez preguntas sobre mí para contestar con tu porqué: qué mito sería, qué autor me llevaría a una isla…</p></article>
+  <article class="ahora-tarjeta"><p class="ahora-et">Hasta que salga el libro</p><p class="ahora-tit"><a href="libro.html">El enigma del libro</a></p><p>Un título sellado que se irá abriendo con acertijos.</p></article>
+</div>
+```

@@ -71,3 +71,9 @@ Revisar las traducciones de las tres citas de la portada; fecha real de la lectu
 - Portada: bloque «Ahora en Ecos» (Adviento, Séneca, enigma del libro), pintado con esos datos.
 - `videos/*.qmd`: un archivo por vídeo (título, fecha, descripción, enlace al reel y fuentes). Al publicar un vídeo nuevo, añadir un archivo igual. Sin miniaturas (Instagram no permite enlazarlas de forma estable).
 - En la página de Saturnales no se dice que los poemas se elijan al azar ni que no se lean: se dice que cada día se elige uno para abrir en stories.
+
+## Juegos (diciembre 2026)
+- Menú «Juegos»: `haiku.qmd`, `quien-lo-dijo.qmd`, `retrato.qmd` y `juegos.qmd` (índice). Motor: `assets/juegos.js`.
+- `assets/juegos-haikus.js`: 75 haikus (día 0 = 4 dic 2026, luego se repite el ciclo). Regla: 5-7-5 sílabas métricas con sinalefa y todos los versos acabados en palabra llana. Cada uno con respuesta, respuestas aceptadas (sin tildes), dos pistas, explicación y fuente antigua.
+- `assets/juegos-citas.js`: 70 citas con texto original, referencia exacta y nota. Traducciones propias. No incluir citas apócrifas como si fueran auténticas.
+- `retrato.qmd`: preguntas sobre Isa sin respuesta correcta; se envían por correo (asunto «[Ecos · Retrato]») o en los comentarios de giscus de esa página.

@@ -1,0 +1,23 @@
+---
+title: "Haiku enigma"
+subtitle: "Un haiku al día sobre Grecia y Roma. ¿De quién habla?"
+description: "Cada día, un haiku sobre un personaje, un mito o una historia del mundo grecorromano. Tienes tres intentos y dos pistas para adivinarlo."
+image: imagenes/mapa-ruta.jpg
+toc: false
+---
+
+Cada día te dejo aquí un haiku de tres versos sobre alguien o algo de Grecia y Roma: un dios, un héroe, un emperador, una poeta, un animal con nombre propio. Escribe de quién crees que habla. Si fallas, te daré una pista, y después otra. Tienes tres intentos, y no hace falta que pongas tildes.
+
+```{=html}
+<div class="juego" id="juego-haiku" aria-live="polite"><noscript>Este juego necesita JavaScript.</noscript></div>
+<script src="assets/juegos-haikus.js"></script>
+<script src="assets/juegos.js"></script>
+```
+
+### Cómo están hechos
+
+Son haikus a la manera española: cinco, siete y cinco sílabas. Las sílabas se cuentan como en la métrica castellana, uniendo la vocal final de una palabra con la inicial de la siguiente (la sinalefa: en «Alas de cera / que el sol…», *que el* cuenta como una sílaba). Todos los versos terminan en palabra llana, para que la cuenta no cambie según la regla de los finales agudos y esdrújulos.
+
+Todo lo que cuentan está en las fuentes antiguas, y cada solución dice dónde leerlo. Cuando una historia tiene varias versiones, o cuando lo que creemos saber es un añadido posterior (la «caja» de Pandora, el talón de Aquiles, el nombre de Galatea), la explicación lo dice.
+
+<p class="juego-otros">¿Te ha sabido a poco? Prueba también <a href="quien-lo-dijo.html">¿Quién lo dijo?</a> o <a href="retrato.html">hazme un retrato a la antigua</a>.</p>

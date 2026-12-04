@@ -5,7 +5,7 @@ window.ECOS_SENECA = {
   inicio: [2026, 11, 1], // 1 de diciembre de 2026 = capítulo I
   capitulos: [
     { n: "I", titulo: "No recibimos una vida breve, la hacemos breve",
-      frase: "Non exiguum temporis habemus, sed multum perdimus.",
+      frase: "Non exiguum temporis habemus, sed multum perdidimus.",
       trad: "No tenemos poco tiempo, sino que perdemos mucho.",
       pregunta: "¿Qué lleváis tiempo dejando para «cuando acabe esto»?",
       url: "https://www.patreon.com/Ecosdenuestrosclasicos/posts/seneca-i-cuando-176912831" },

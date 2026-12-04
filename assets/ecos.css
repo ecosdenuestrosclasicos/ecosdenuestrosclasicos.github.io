@@ -976,3 +976,53 @@ p.ahora-mas { margin-top: .7rem; font-size: .95rem; }
 .seneca-pendiente { color: var(--oliva); }
 .video-enlace { margin: 1.2rem 0 1.6rem; }
 .ahora-tarjeta p, .seneca-cap p, .sat-puerta-texto p { text-align: left; hyphens: manual; }
+
+/* ---------- Juegos: haiku enigma, ¿Quién lo dijo?, retrato ---------- */
+.juego { max-width: 36rem; margin: 1.6rem auto 2rem; padding: 1.4rem 1.5rem 1.2rem; background: #FBF7EF;
+  border: 1px solid rgba(167,134,88,.6); border-top: 3px solid var(--granate); }
+.juego p, .juego li { text-align: left; hyphens: manual; }
+.juego-fecha { font-family: var(--fell); font-style: italic; color: var(--bronce-osc); margin: 0 0 .8rem; text-align: center !important; }
+.haiku { font-family: var(--fell); font-size: 1.55rem; line-height: 1.5; color: var(--burdeos); text-align: center;
+  border: 0; margin: .4rem 0 1.2rem; padding: 0; font-style: italic; }
+.juego-pistas { list-style: none; padding: 0; margin: 0 0 .8rem; }
+.juego-pistas li { background: var(--marfil); border-left: 3px solid var(--bronce); padding: .45rem .7rem; margin-bottom: .4rem; font-size: 1rem; }
+.juego-fallos { font-size: .95rem; color: var(--oliva); margin: 0 0 .6rem; }
+.juego-form label { display: block; font-style: italic; color: var(--burdeos); margin-bottom: .35rem; }
+.juego-form label span { color: var(--oliva); font-size: .9em; margin-left: .3rem; }
+.juego-fila { display: flex; gap: .5rem; flex-wrap: wrap; }
+.juego-fila input { flex: 1 1 12rem; font: inherit; font-size: 1.1rem; padding: .45rem .6rem; border: 1px solid var(--bronce); background: #fff; }
+.juego-fila input:focus { outline: 2px solid var(--granate); outline-offset: 1px; }
+.juego-fila .boton { cursor: pointer; }
+.juego-enlace { background: none; border: 0; padding: 0; font: inherit; color: var(--granate); text-decoration: underline;
+  text-underline-offset: .18em; cursor: pointer; }
+.juego-enlace:hover { color: var(--burdeos); }
+.juego-rendirse { margin-top: .7rem; font-size: .95rem; }
+.juego-solucion { border-top: 1px solid rgba(167,134,88,.5); margin-top: .6rem; padding-top: .9rem; }
+.juego-veredicto { font-size: 1.15rem; color: var(--burdeos); }
+.juego-fuente { font-size: .92rem; color: var(--oliva); font-style: italic; }
+.juego-compartir { cursor: pointer; margin-top: .3rem; }
+.juego-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 1.1rem 0 0; font-size: .95rem; }
+.juego-otros { text-align: center; font-style: italic; margin-top: 2rem; }
+.cita-texto { font-family: var(--garamond); font-size: 1.35rem; line-height: 1.45; color: var(--tinta); border: 0;
+  margin: .2rem 0 .6rem; padding: 0; text-align: center; }
+.cita-original { font-style: italic; color: var(--bronce-osc); text-align: center !important; margin: 0 0 1.1rem; font-size: 1rem; }
+.cita-opciones { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .5rem; }
+.cita-op { font: inherit; font-size: 1.05rem; padding: .55rem .7rem; background: #fff; border: 1px solid var(--bronce);
+  color: var(--tinta); cursor: pointer; text-align: center; }
+.cita-op:hover:not([disabled]) { background: var(--granate); color: var(--marfil); border-color: var(--granate); }
+.cita-op:focus-visible { outline: 2px solid var(--granate); outline-offset: 2px; }
+.cita-op[disabled] { cursor: default; opacity: .7; }
+.cita-op.cita-bien { background: #3F5A3C; color: var(--marfil); border-color: #3F5A3C; opacity: 1; }
+.cita-op.cita-mal { background: var(--pergamino); text-decoration: line-through; opacity: 1; }
+.retrato-preguntas { padding-left: 1.4rem; margin: 0 0 .6rem; }
+.retrato-preguntas li { margin-bottom: .9rem; }
+.retrato-preguntas li::marker { color: var(--granate); font-family: var(--fell); }
+.retrato-preguntas label { display: block; font-style: normal; color: var(--tinta); margin: 0 0 .3rem; }
+.retrato-preguntas textarea { width: 100%; }
+.juegos-lista { max-width: 52rem; margin: 1.2rem auto; }
+.ahora-haiku { font-family: var(--fell); font-style: italic; color: var(--burdeos); font-size: 1.1rem; }
+@media (max-width: 36rem) { .haiku { font-size: 1.3rem; } .juego { padding: 1.1rem 1rem; } }
+.juego blockquote.haiku, .juego blockquote.cita-texto { border-left: 0 !important; padding-left: 0 !important; }
+.juego p, .juego li { text-align: left !important; }
+.juego .juego-fecha, .juego .cita-original { text-align: center !important; }
+.ahora-tarjetas { grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr)); }

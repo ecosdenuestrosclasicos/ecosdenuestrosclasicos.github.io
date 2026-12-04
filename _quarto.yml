@@ -14,6 +14,9 @@ project:
     - assets/palabras-dia.js
     - assets/palabra-dia.js
     - assets/lectura-seneca.js
+    - assets/juegos.js
+    - assets/juegos-haikus.js
+    - assets/juegos-citas.js
     - assets/fecha-romana.js
     - assets/libro-datos.js
     - assets/libro-juego.js
@@ -49,6 +52,16 @@ website:
     left:
       - text: "El enigma del libro"
         href: libro.qmd
+      - text: "Juegos"
+        menu:
+          - text: "Haiku enigma"
+            href: haiku.qmd
+          - text: "¿Quién lo dijo?"
+            href: quien-lo-dijo.qmd
+          - text: "Hazme un retrato a la antigua"
+            href: retrato.qmd
+          - text: "Todos los juegos"
+            href: juegos.qmd
       - text: "Sobre Ecos"
         menu:
           - text: "El proyecto"
