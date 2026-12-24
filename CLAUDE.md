@@ -77,3 +77,9 @@ Revisar las traducciones de las tres citas de la portada; fecha real de la lectu
 - `assets/juegos-haikus.js`: 75 haikus (día 0 = 4 dic 2026, luego se repite el ciclo). Regla: 5-7-5 sílabas métricas con sinalefa y todos los versos acabados en palabra llana. Cada uno con respuesta, respuestas aceptadas (sin tildes), dos pistas, explicación y fuente antigua.
 - `assets/juegos-citas.js`: 70 citas con texto original, referencia exacta y nota. Traducciones propias. No incluir citas apócrifas como si fueran auténticas.
 - `retrato.qmd`: preguntas sobre Isa sin respuesta correcta; se envían por correo (asunto «[Ecos · Retrato]») o en los comentarios de giscus de esa página.
+
+## Navidad (24 dic 2026 - 6 ene 2027)
+- `assets/navidad.html` (en include-after-body): datos `ECOS_NAVIDAD` (vídeo de Mini Odi y una curiosidad clásica por día con su fuente) y franja de felicitación del 24 de diciembre al 6 de enero. La franja del Adviento se apaga el 23.
+- El vídeo está en `imagenes/navidad/` (comprimido a 720×1280). Cualquier `.ecos-estreno` lo muestra a partir del 25 de diciembre; antes, portada y cuenta atrás.
+- Página `navidad.qmd`, ficha `videos/2026-12-25-mini-odi-ha-perdido-su-eco.qmd` y tarjeta en «Ahora en Ecos».
+- Pasado Reyes se puede quitar `assets/navidad.html` de `_quarto.yml`; la página y el vídeo pueden quedarse.

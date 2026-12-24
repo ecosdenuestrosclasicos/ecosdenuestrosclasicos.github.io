@@ -1,0 +1,130 @@
+<!-- Navidad en Ecos (24 de diciembre de 2026 - 6 de enero de 2027).
+     ECOS_NAVIDAD: el vídeo de Mini Odi (se estrena el 25 de diciembre) y una curiosidad clásica para cada día.
+     La franja sale arriba en todas las páginas del 24 de diciembre al 6 de enero (sustituye a la del Adviento).
+     Cualquier elemento con la clase .ecos-estreno muestra el vídeo solo a partir de la fecha del estreno;
+     antes enseña la portada y una cuenta atrás. Lo usan navidad.qmd, la ficha del vídeo y la portada. -->
+<script>
+window.ECOS_NAVIDAD = {
+  estreno: [2026, 11, 25],
+  video: { titulo: "Mini Odi ha perdido su eco",
+           mp4: "/imagenes/navidad/mini-odi-eco-perdido.mp4",
+           portada: "/imagenes/navidad/mini-odi-eco-perdido.jpg" },
+  // Una curiosidad por día: clave "mes-día" (mes de 1 a 12).
+  dias: {
+    "12-24": { titulo: "La noche más larga",
+      texto: "Los romanos llamaban bruma al solsticio de invierno. Según Varrón, la palabra viene de brevissimus: el día más corto del año. Y lo situaban justo ahora: Plinio y Columela lo ponen el 25 de diciembre.",
+      fuente: "Varrón, Sobre la lengua latina VI, 8; Plinio, Historia natural XVIII, 221; Columela XI, 2, 94" },
+    "12-25": { titulo: "El primer 25 de diciembre",
+      texto: "El documento más antiguo que celebra la Navidad este día es un calendario romano copiado en el año 354. En la lista de mártires dice: «VIII kal. Ian. natus Christus in Betleem Iudeae». En otra página del mismo calendario, el 25 de diciembre es el «N(atalis) Invicti», el nacimiento del Sol Invicto. La relación entre las dos fiestas todavía se discute.",
+      fuente: "Cronógrafo del año 354 (Depositio martyrum y calendario de fiestas)" },
+    "12-26": { titulo: "Magos, no reyes",
+      texto: "El Evangelio de Mateo, escrito en griego, habla de unos mágoi venidos de Oriente, sin decir cuántos eran ni que fueran reyes. Para Heródoto, los magos eran una tribu de los medos, encargada de los sacrificios entre los persas. El número tres se dedujo de los regalos: oro, incienso y mirra.",
+      fuente: "Mateo 2, 1-11; Heródoto I, 101 y 132" },
+    "12-27": { titulo: "Melchor, Gaspar y Baltasar, en mosaico",
+      texto: "Tertuliano ya decía, hacia el año 200, que en Oriente los magos eran casi reyes. Los tres nombres que usamos aparecen escritos encima de sus cabezas en un mosaico de Sant'Apollinare Nuovo, en Rávena, del siglo VI. Allí llevan gorros frigios y calzas persas.",
+      fuente: "Tertuliano, Contra Marción III, 13, 8; mosaico de Sant'Apollinare Nuovo (Rávena)" },
+    "12-28": { titulo: "El buey y la mula no están en el Evangelio",
+      texto: "Lucas solo dice que el niño fue acostado en un pesebre (phátne). El buey y la mula vienen de un verso de Isaías, «conoce el buey a su amo, y el asno el pesebre de su señor», y entran en el relato con el Evangelio del Pseudo-Mateo, de hacia el siglo VII.",
+      fuente: "Lucas 2, 7; Isaías 1, 3; Evangelio del Pseudo-Mateo 14" },
+    "12-29": { titulo: "El censo de Augusto",
+      texto: "Lucas cuenta que José y María fueron a Belén por un censo ordenado por Augusto cuando Quirinio gobernaba Siria. Flavio Josefo sitúa ese censo en el año 6 d. C., pero Herodes, que según Mateo seguía vivo, había muerto hacia el 4 a. C. Los historiadores llevan siglos discutiendo cómo encajarlo.",
+      fuente: "Lucas 2, 1-5; Flavio Josefo, Antigüedades judías XVIII, 1-2 y 26" },
+    "12-30": { titulo: "No existe el año cero",
+      texto: "Contar los años desde el nacimiento de Cristo lo propuso el monje Dionisio el Exiguo en el año 525, para sus tablas de la Pascua. Pasó del 1 a. C. al 1 d. C. sin año cero, porque los romanos no usaban el cero. Y como Herodes murió hacia el 4 a. C., Jesús nació, paradójicamente, unos años «antes de Cristo».",
+      fuente: "Dionisio el Exiguo, Liber de Paschate (525); Beda, Historia eclesiástica" },
+    "12-31": { titulo: "Un cuarto para huir de la fiesta",
+      texto: "Plinio el Joven tenía en su villa de Laurento una habitación apartada. Cuando llegaban las Saturnales y toda la casa gritaba y celebraba, él se encerraba allí: así ni él estorbaba sus juegos ni ellos sus estudios.",
+      fuente: "Plinio el Joven, Cartas II, 17, 24" },
+    "1-1": { titulo: "Estrenar viene de Roma",
+      texto: "El 1 de enero los romanos se hacían regalos llamados strenae, que relacionaban con Strenia, una diosa con un pequeño santuario junto a la Vía Sacra. De strena viene nuestro «estrenar» y la «estrena», el primer regalo o el primer uso de algo. Suetonio cuenta que Calígula se ponía en la puerta de palacio a recibir las estrenas.",
+      fuente: "Varrón, Sobre la lengua latina V, 47; Suetonio, Augusto 57 y Calígula 42" },
+    "1-2": { titulo: "Dulces para Jano",
+      texto: "Enero es el mes de Jano, el dios de las dos caras, que mira a la vez hacia el año que se va y hacia el que llega. Ovidio le pregunta por qué el primer día se regalan dátiles, higos secos y miel. Jano responde que es un presagio: para que el año entero sepa igual de dulce.",
+      fuente: "Ovidio, Fastos I, 63-288 (los dulces, 185-188)" },
+    "1-3": { titulo: "El muérdago de los druidas",
+      texto: "Plinio describe cómo los druidas de la Galia cortaban el muérdago de los robles con una hoz de oro, vestidos de blanco, el sexto día de la luna, y sacrificaban dos toros blancos. Lo llamaban «el que todo lo cura». Lo de besarse debajo es muchísimo más tardío.",
+      fuente: "Plinio, Historia natural XVI, 249-251" },
+    "1-4": { titulo: "Nicolás de Mira",
+      texto: "Antes de ser Santa Claus fue Nicolás, obispo de Mira, en Licia, en el sur de la actual Turquía, en el siglo IV. La historia de las tres bolsas de oro que dejó a escondidas para la dote de tres hermanas la cuentan vidas escritas siglos después. Sus restos se llevaron a Bari en 1087.",
+      fuente: "Miguel el Archimandrita, Vida de san Nicolás (siglo IX)" },
+    "1-5": { titulo: "Séneca y el mes en que la ciudad suda",
+      texto: "«Es diciembre: la ciudad entera suda», escribe Séneca a Lucilio. Todo el mundo está de fiesta y él se pregunta si debe unirse o quedarse aparte. Su respuesta: celebrarlo, pero sin perderse; ser como los demás sin dejar de ser uno mismo.",
+      fuente: "Séneca, Cartas a Lucilio 18, 1-4" },
+    "1-6": { titulo: "Epifanía",
+      texto: "Epipháneia es una palabra griega: «aparición, manifestación», la de un dios que se deja ver. Por eso algunos reyes helenísticos se llamaron Epífanes, «el que se manifiesta». A Antíoco IV Epífanes, cuenta Polibio, sus súbditos lo apodaron Epímanes: «el loco».",
+      fuente: "Polibio XXVI, 1" }
+  }
+};
+(function () {
+  var N = window.ECOS_NAVIDAD;
+  function hoyClave(h) { return (h.getMonth() + 1) + "-" + h.getDate(); }
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+  N.estrenado = function () { var e = N.estreno; return new Date() >= new Date(e[0], e[1], e[2]); };
+  N.hoy = function () { return N.dias[hoyClave(new Date())] || null; };
+  N.activa = function () {
+    var h = new Date(), y = h.getFullYear(), m = h.getMonth(), d = h.getDate();
+    return (y === 2026 && m === 11 && d >= 24) || (y === 2027 && m === 0 && d <= 6);
+  };
+
+  // Vídeo con estreno: antes de la fecha, portada y cuenta atrás
+  function estrenos() {
+    var cajas = document.querySelectorAll(".ecos-estreno");
+    Array.prototype.forEach.call(cajas, function (c) {
+      var V = N.video;
+      if (N.estrenado()) {
+        c.innerHTML = '<video controls playsinline preload="metadata" poster="' + V.portada + '">' +
+          '<source src="' + V.mp4 + '" type="video/mp4">Tu navegador no puede reproducir este vídeo.</video>';
+        return;
+      }
+      c.innerHTML = '<div class="estreno-espera"><img src="' + V.portada + '" alt="Portada del vídeo: ' + esc(V.titulo) +
+        '. Isabel y Mini Odi, con gorros de Navidad, caminan sobre un mapa iluminado bajo un cielo de estrellas." loading="lazy">' +
+        '<div class="estreno-cartel"><p class="estreno-cuando">Se estrena el 25 de diciembre</p><p class="estreno-cuenta" aria-live="off"></p></div></div>';
+      var cuenta = c.querySelector(".estreno-cuenta");
+      var e = N.estreno, fin = new Date(e[0], e[1], e[2]).getTime();
+      (function tic() {
+        var s = Math.max(0, Math.round((fin - Date.now()) / 1000));
+        if (s === 0) { estrenos(); return; }
+        var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
+        cuenta.textContent = (h ? h + " h " : "") + m + " min " + (x < 10 ? "0" : "") + x + " s";
+        setTimeout(tic, 1000);
+      })();
+    });
+  }
+
+  // Franja de arriba, del 24 de diciembre al 6 de enero
+  function franja() {
+    if (!N.activa()) return;
+    try { if (sessionStorage.getItem("ecos-navidad-cerrada") === "1") return; } catch (e) {}
+    var h = new Date(), m = h.getMonth(), d = h.getDate(), cur = N.hoy();
+    var titular, extra;
+    if (m === 11 && d === 24) { titular = "¡Feliz Nochebuena!"; extra = 'Mañana se estrena aquí <a class="aniv-enlace" href="/navidad.html">«Mini Odi ha perdido su eco»</a>'; }
+    else if (m === 11 && d === 25) { titular = "¡Feliz Navidad!"; extra = 'Ya puedes ver <a class="aniv-enlace" href="/navidad.html">«Mini Odi ha perdido su eco»</a>'; }
+    else if (m === 0 && d === 1) { titular = "¡Feliz 2027!"; extra = '<a class="aniv-enlace" href="/navidad.html">La Navidad de Ecos: una curiosidad clásica cada día</a>'; }
+    else if (m === 0 && d === 6) { titular = "¡Felices Reyes!"; extra = '<a class="aniv-enlace" href="/navidad.html">Último día de la Navidad de Ecos</a>'; }
+    else { titular = "Felices fiestas"; extra = '<a class="aniv-enlace" href="/navidad.html">La Navidad de Ecos: el vídeo de Mini Odi y una curiosidad cada día</a>'; }
+    var f = document.createElement("aside");
+    f.className = "franja-aniversario franja-navidad";
+    f.setAttribute("aria-label", "Felicitación de Navidad de Ecos");
+    f.innerHTML =
+      '<div class="aniv-dentro">' +
+        '<div class="aniv-lado aniv-fiesta">' +
+          '<p class="aniv-titular"><span class="aniv-anno" aria-hidden="true">✶</span>' + titular + '</p>' +
+          '<p class="aniv-extra">' + extra + '</p>' +
+        '</div>' +
+        (cur ? '<div class="aniv-lado aniv-sabiduria"><p class="aniv-cita">' + esc(cur.titulo) + '</p>' +
+          '<p class="aniv-trad"><a class="aniv-enlace" href="/navidad.html#hoy">La curiosidad clásica de hoy</a></p></div>' : '') +
+      '</div>' +
+      '<button class="aniv-cerrar" type="button" aria-label="Cerrar la felicitación">×</button>';
+    var destino = document.getElementById("quarto-content");
+    if (!destino || !destino.parentNode) return;
+    destino.parentNode.insertBefore(f, destino);
+    f.querySelector(".aniv-cerrar").addEventListener("click", function () {
+      f.remove();
+      try { sessionStorage.setItem("ecos-navidad-cerrada", "1"); } catch (e) {}
+    });
+  }
+
+  function arrancar() { franja(); estrenos(); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", arrancar); else arrancar();
+})();
+</script>

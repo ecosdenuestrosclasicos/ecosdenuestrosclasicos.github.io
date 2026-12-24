@@ -29,7 +29,7 @@ Leemos un libro entero entre todos, poco a poco y con el contexto delante.
   <article class="ficha ficha-en-curso">
     <span class="signatura">LEC. 02 · Séneca · en curso</span>
     <h3><a href="lecturas/brevedad-de-la-vida.html"><cite>Sobre la brevedad de la vida</cite></a></h3>
-    <p>Un capítulo al día del 1 al 20 de diciembre: texto latino, traducción y una pregunta para pensar. El índice se completa cada día.</p>
+    <p>Un capítulo casi cada día desde el 1 de diciembre: texto latino, traducción y una pregunta para pensar. El índice se completa con cada capítulo.</p>
     <span class="relacion">Lectura conjunta · diciembre</span>
   </article>
   <article class="ficha">

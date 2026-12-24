@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', function () {
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
   var hoy = new Date(), t = [];
   var A = window.ECOS_ADVIENTO;
-  if (A && hoy.getFullYear() === 2026 && hoy.getMonth() === 11 && hoy.getDate() <= 25) {
+  if (A && hoy.getFullYear() === 2026 && hoy.getMonth() === 11 && hoy.getDate() <= 23) {
     var d = Math.min(hoy.getDate(), 24), u = 0;
     for (var i = d; i >= 1; i--) if (A[i]) { u = i; break; }
     var r = u ? A[u][A[u].length - 1] : null;
@@ -45,7 +45,8 @@ document.addEventListener('DOMContentLoaded', function () {
   var S = window.ECOS_SENECA;
   if (S) {
     var pub = S.capitulos.filter(function (c) { return c.url; }), c = pub[pub.length - 1];
-    var fin = new Date(S.inicio[0], S.inicio[1], S.inicio[2] + S.capitulos.length + 7);
+    var pend = S.capitulos.some(function (x) { return !x.url; });
+    var fin = pend ? new Date(2027, 1, 1) : new Date(c.fecha[0], c.fecha[1], c.fecha[2] + 10);
     if (c && hoy < fin) t.push('<article class="ahora-tarjeta"><p class="ahora-et">Leemos juntos · Séneca, capítulo ' + c.n + '</p>' +
       '<p class="ahora-tit"><a href="' + c.url + '">' + esc(c.titulo) + '</a></p>' +
       '<p><i lang="la">' + esc(c.frase) + '</i><br>«' + esc(c.trad) + '»</p>' +
@@ -64,6 +65,16 @@ document.addEventListener('DOMContentLoaded', function () {
     '<p class="ahora-tit"><a href="libro.html">Un título sellado, 15 lugares y 23 fechas por desvelar</a></p>' +
     '<p>El libro que estoy escribiendo se irá abriendo con acertijos hasta su publicación. ¿Te atreves con la palabra?</p>' +
     '<p class="ahora-mas"><a href="suscribete.html">Los acertijos llegan antes por la newsletter</a></p></article>');
+  var NV = window.ECOS_NAVIDAD;
+  if (NV && NV.activa()) {
+    var cu = NV.hoy(), ya = NV.estrenado();
+    t.unshift('<article class="ahora-tarjeta ahora-navidad"><p class="ahora-et">' +
+      (hoy.getMonth() === 11 && hoy.getDate() === 24 ? '¡Feliz Nochebuena!' : (hoy.getMonth() === 11 && hoy.getDate() === 25 ? '¡Feliz Navidad!' : 'Felices fiestas')) + '</p>' +
+      '<a class="ahora-navidad-img" href="navidad.html"><img src="' + NV.video.portada + '" alt="" loading="lazy"></a>' +
+      '<p class="ahora-tit"><a href="navidad.html">' + (ya ? (hoy.getMonth() === 11 && hoy.getDate() === 25 ? 'Estreno: ' : 'Vídeo de Navidad: ') : 'Mañana se estrena: ') + esc(NV.video.titulo) + '</a></p>' +
+      (cu ? '<p>' + esc(cu.titulo) + '. Una curiosidad clásica para cada día de fiesta.</p>' : '') +
+      '<p class="ahora-mas"><a href="navidad.html">La Navidad de Ecos</a></p></article>');
+  }
   caja.innerHTML = t.join('');
   document.getElementById('ahora').hidden = false;
 });

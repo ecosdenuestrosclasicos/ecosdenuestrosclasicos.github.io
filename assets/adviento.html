@@ -20,7 +20,7 @@ window.ECOS_ADVIENTO = {
 };
 (function () {
   var hoy = new Date();
-  if (hoy.getFullYear() !== 2026 || hoy.getMonth() !== 11 || hoy.getDate() > 25) return;
+  if (hoy.getFullYear() !== 2026 || hoy.getMonth() !== 11 || hoy.getDate() > 23) return; // del 24 en adelante sale la franja de Navidad (assets/navidad.html)
   if (/saturnales(\.html)?$/.test(location.pathname)) return;
   try { if (sessionStorage.getItem("ecos-adviento-cerrada") === "1") return; } catch (e) {}
   var A = window.ECOS_ADVIENTO, d = Math.min(hoy.getDate(), 24), ultimo = 0;

@@ -1,0 +1,45 @@
+---
+title: "La Navidad de Ecos"
+subtitle: "¡Feliz Nochebuena y feliz Navidad! Un cuento de Mini Odi y una curiosidad clásica para cada día de fiesta"
+description: "El vídeo de Navidad de Ecos, «Mini Odi ha perdido su eco», y catorce curiosidades del mundo grecorromano, del 24 de diciembre a Reyes."
+image: imagenes/navidad/mini-odi-eco-perdido.jpg
+toc: false
+---
+
+```{=html}
+<div class="navidad-cabecera">
+  <div class="navidad-video ecos-estreno"><noscript><video controls playsinline preload="metadata" poster="imagenes/navidad/mini-odi-eco-perdido.jpg"><source src="imagenes/navidad/mini-odi-eco-perdido.mp4" type="video/mp4"></video></noscript></div>
+  <div class="navidad-saludo">
+    <p class="navidad-titulo">Mini Odi ha perdido su eco</p>
+    <p>Este año la felicitación de Ecos es un cuento. Mini Odi pierde su «¡cuac!» y salimos a buscarlo por el Coliseo, el Vesubio y el mar, hasta que, volviendo a casa, lo entendí.</p>
+    <p>Gracias por acompañarme en este primer año de Ecos, por cada mensaje y cada comentario. Que paséis una Nochebuena tranquila y una muy feliz Navidad.</p>
+    <p class="navidad-firma">Isabel</p>
+  </div>
+</div>
+```
+
+## Doce días y dos más: curiosidades clásicas para estas fiestas
+
+Del 24 de diciembre a Reyes, una curiosidad al día sobre lo que griegos y romanos tienen que ver con estas fechas. Todas van con su fuente, y la de hoy aparece marcada.
+
+```{=html}
+<ol class="navidad-dias" id="navidad-dias"></ol>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var N = window.ECOS_NAVIDAD, ol = document.getElementById('navidad-dias');
+  if (!N || !ol) return;
+  var MES = { 12: 'diciembre', 1: 'enero' }, h = new Date(), hoy = (h.getMonth() + 1) + '-' + h.getDate();
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  ol.innerHTML = Object.keys(N.dias).map(function (k) {
+    var c = N.dias[k], p = k.split('-'), es = k === hoy;
+    return '<li class="navidad-dia' + (es ? ' es-hoy' : '') + '"' + (es ? ' id="hoy"' : '') + '>' +
+      '<p class="navidad-fecha">' + p[1] + ' de ' + MES[p[0]] + (es ? ' · hoy' : '') + '</p>' +
+      '<p class="navidad-dia-titulo">' + esc(c.titulo) + '</p><p>' + esc(c.texto) + '</p>' +
+      '<p class="navidad-fuente">' + esc(c.fuente) + '</p></li>';
+  }).join('');
+  if (location.hash === '#hoy') { var el = document.getElementById('hoy'); if (el) el.scrollIntoView(); }
+});
+</script>
+```
+
+<p class="juego-otros">Y si te sobra un rato entre turrón y turrón: el <a href="haiku.html">haiku enigma</a>, <a href="quien-lo-dijo.html">¿Quién lo dijo?</a> y <a href="retrato.html">hazme un retrato a la antigua</a>.</p>

@@ -1,7 +1,7 @@
 ---
 title: "*Sobre la brevedad de la vida*, de Séneca"
-subtitle: "Una lectura conjunta: un capítulo al día, del 1 al 20 de diciembre"
-description: "Leemos juntos De brevitate vitae de Séneca, un capítulo al día en Patreon: texto latino, traducción y una reflexión para el día a día."
+subtitle: "Una lectura conjunta en diciembre, capítulo a capítulo"
+description: "Leemos juntos De brevitate vitae de Séneca, un capítulo casi cada día en Patreon: texto latino, traducción y una reflexión para el día a día."
 date: 2026-12-01
 categories: [Lecturas, Roma, Séneca, Filosofía]
 image: ../imagenes/mapa-ruta.jpg
@@ -9,7 +9,7 @@ image: ../imagenes/mapa-ruta.jpg
 
 Diciembre es el mes en que más se nos escapa el tiempo, así que lo pasamos con Séneca. *Sobre la brevedad de la vida* (*De brevitate vitae*) es un diálogo breve, de veinte capítulos, dirigido a su amigo Paulino, que estaba a cargo del abastecimiento de trigo de Roma. Su tesis cabe en una frase: no es que la vida sea corta, es que la desperdiciamos.
 
-Cada día publico en Patreon un capítulo: el texto latino, mi traducción, algún detalle de lengua o de contexto y una pregunta para pensar. Aquí tienes el índice, que se va completando día a día.
+Casi cada día publico en Patreon un capítulo (los fines de semana descansamos): el texto latino, mi traducción, algún detalle de lengua o de contexto y una pregunta para pensar. Aquí tienes el índice, que se va completando con cada capítulo.
 
 ```{=html}
 <ol class="seneca-indice" id="seneca-indice"></ol>
@@ -20,9 +20,9 @@ Cada día publico en Patreon un capítulo: el texto latino, mi traducción, alg�
   if (!S || !ol) return;
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
   var hoy = new Date(); hoy.setHours(12, 0, 0, 0);
-  ol.innerHTML = S.capitulos.map(function (c, i) {
-    var fecha = new Date(S.inicio[0], S.inicio[1], S.inicio[2] + i, 12);
-    var cuando = fecha.getDate() + ' de diciembre';
+  ol.innerHTML = S.capitulos.map(function (c) {
+    var fecha = c.fecha ? new Date(c.fecha[0], c.fecha[1], c.fecha[2], 12) : null;
+    var cuando = fecha ? fecha.getDate() + ' de diciembre' : 'Próximamente';
     if (c.url) {
       return '<li class="seneca-cap publicado"><span class="seneca-num">' + c.n + '</span><div>' +
         '<p class="seneca-fecha">' + cuando + '</p>' +
@@ -31,7 +31,7 @@ Cada día publico en Patreon un capítulo: el texto latino, mi traducción, alg�
         '<p class="seneca-pregunta">' + esc(c.pregunta) + '</p></div></li>';
     }
     return '<li class="seneca-cap"><span class="seneca-num">' + c.n + '</span><div><p class="seneca-fecha">' + cuando +
-      (fecha.toDateString() === hoy.toDateString() ? ' · hoy' : '') + '</p><p class="seneca-pendiente">Capítulo ' + c.n + ', muy pronto</p></div></li>';
+      (fecha && fecha.toDateString() === hoy.toDateString() ? ' · hoy' : '') + '</p><p class="seneca-pendiente">Capítulo ' + c.n + (fecha ? '' : ', muy pronto') + '</p></div></li>';
   }).join('');
 })();
 </script>

@@ -90,6 +90,8 @@ website:
             href: suscribete.qmd
           - text: "Saturnales: mándame un poema"
             href: saturnales.qmd
+          - text: "La Navidad de Ecos"
+            href: navidad.qmd
       - text: "Prensa y colaboraciones"
         href: colaboraciones.qmd
       - text: "Contacto"
@@ -135,6 +137,7 @@ format:
       - assets/apoyo.html
       - assets/aniversario.html
       - assets/adviento.html
+      - assets/navidad.html
       - assets/compartir.html
     toc: false
     smooth-scroll: true

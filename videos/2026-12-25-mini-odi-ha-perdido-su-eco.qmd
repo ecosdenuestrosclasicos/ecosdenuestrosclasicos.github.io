@@ -1,0 +1,14 @@
+---
+title: "Mini Odi ha perdido su eco"
+description: "La felicitación de Navidad de Ecos: Mini Odi pierde su «¡cuac!» y salimos a buscarlo por el Coliseo, el Vesubio y el mar."
+date: 2026-12-25
+categories: [Vídeos, Navidad, Mini Odi]
+image: ../imagenes/navidad/mini-odi-eco-perdido.jpg
+---
+
+La felicitación de Navidad de Ecos: Mini Odi pierde su «¡cuac!» y salimos a buscarlo por el Coliseo, el Vesubio y el mar, hasta que, volviendo a casa, lo entendí.
+
+```{=html}
+<div class="navidad-video navidad-video-ficha ecos-estreno"></div>
+<p class="video-enlace"><a class="boton lleno" href="../navidad.html">La Navidad de Ecos: una curiosidad clásica cada día</a></p>
+```
